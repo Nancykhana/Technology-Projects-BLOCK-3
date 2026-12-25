@@ -31,12 +31,16 @@ If you believe this is a mistake, reply with your full name, date of birth, and 
 ### Questions
 
 1.  Who appears to be the sender?
+The sender appears to be the Security Team, using the email address support@secure-verification-update.com.
+
 2.  Does the email create urgency or pressure?
+Yes. The email creates urgency by threatening to lock the account within 24 hours unless the recipient verifies their information. This pressures the user into acting quickly without thinking carefully.
 3.  Are there spelling or grammar mistakes?
+There are no obvious spelling or major grammar mistakes. However, the generic greeting "Hello User" and unusual wording are suspicious.
 4.  Does the link match the organisation domain?
-
+No. The link uses secure-update-verification.com, which does not match the sender's domain, secure-verification-update.com. This is a warning sign of phishing.
 ### Reflection
-
+Attackers use phishing emails to trick people into revealing sensitive information, such as passwords, bank details and personal information. They may also use phishing to spread malware, steal money or gain unauthorised access to accounts. They often pretend to be trusted organisations to make their emails look genuine.
 Explain why attackers use phishing emails.
 
 ------------------------------------------------------------------------
@@ -45,16 +49,23 @@ Explain why attackers use phishing emails.
 
 Hover over the link in the email (or copy link) and inspect the URL.
 
-### Screenshot
+# screenshot
 
+However, the destination is suspicious because it uses an unfamiliar domain and an insecure HTTP connection rather than HTTPS.
 (Add screenshot) <img width="2216" height="1340" alt="image" src="https://github.com/user-attachments/assets/529f3fc5-2cf2-449b-a9de-1b8cb7217668" />
 
 
 ### Questions
 
 1.  Does the displayed link match the actual URL?
+The displayed link and the URL provided in the email appear to match:
+
+http://secure-update-verification.com/login-confirmation
+
+However, the destination is suspicious because it uses an unfamiliar domain and an insecure HTTP connection rather than HTTPS.
+
 2.  Are there unusual domain names?
-
+Yes. The domain secure-update-verification.com is unusual because it uses several security-related words to appear trustworthy. It does not clearly identify a recognised organisation and is different from the sender's email domain.
 ### Reflection
-
+Users should inspect links before clicking because attackers can create fake websites that look like genuine login pages. These websites may steal passwords, personal information and banking details. Checking the URL helps users identify suspicious or misleading websites and avoid scams. Users should also avoid clicking unexpected links and visit official websites by typing their addresses directly into the browser.
 Explain why users should always inspect links before clicking them.
